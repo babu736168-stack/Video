@@ -14,22 +14,22 @@ The chat then joins them, fixes the sound and adds the thumbnail text.
 **studio.png**
 > 3D Pixar-style cartoon cosy podcast studio, wooden table with two microphones, two chairs, warm fairy lights on the wall behind, bright warm colours, no people.
 
-## Step 2 – Video clips (8 sec each, 16:9; add chintu.png + bantu.png + studio.png as ingredients)
+## Step 2 – Video clips (Flow makes 8 sec per clip; 4 clips = about 32 sec in total. Each, 16:9; add chintu.png + bantu.png + studio.png as ingredients)
 
 Every clip prompt ends with the same line, so all four look alike:
 `3D Pixar-style cartoon, cosy podcast studio with fairy lights, two microphones on a wooden table. Only the character who is speaking moves his lips. No other dialogue, no subtitles, no music.`
 
 **scene1.mp4**
-> Medium shot. Chintu and Bantu sit at the podcast table. Bantu turns to Chintu, worried, and says in Hindi, fast and excited: "अरे चिंटू, तेरी आँखें इतनी लाल क्यों हैं?" Chintu sits slumped, yawning, eyes half-closed, holding chai, and stays silent. Slow camera push-in. + same ending line
+> Medium shot. Chintu and Bantu sit at the podcast table. Bantu turns to Chintu, worried, and says in Hindi, fast and excited: "अरे चिंटू, तेरी आँखें इतनी लाल क्यों हैं?" Chintu sits slumped, yawning, eyes half-closed, holding chai, and stays silent. Slow camera push-in. 3D Pixar-style cartoon, cosy podcast studio with fairy lights, two microphones on a wooden table. Only the character who is speaking moves his lips. No other dialogue, no subtitles, no music.
 
 **scene2.mp4**
-> Close-up of Chintu. He answers slowly in a sleepy, tired Hindi voice: "दस दिन से सोया नहीं हूँ।" Then close-up of Bantu: his eyes go wide, his jaw drops, he leans back and says fast in Hindi: "बाप रे! दस दिन? क्यों?" + same ending line
+> Close-up of Chintu. He answers slowly in a sleepy, tired Hindi voice: "दस दिन से सोया नहीं हूँ।" Then close-up of Bantu: his eyes go wide, his jaw drops, he leans back and says fast in Hindi: "बाप रे! दस दिन? क्यों?" 3D Pixar-style cartoon, cosy podcast studio with fairy lights, two microphones on a wooden table. Only the character who is speaking moves his lips. No other dialogue, no subtitles, no music.
 
 **scene3.mp4**
-> Close-up of Chintu. He calmly sips chai, nods seriously as if saying something very wise, and says slowly in a sleepy Hindi voice: "क्योंकि दस दिन लगातार सोना... तो बहुत ज़्यादा हो जाता।" His eyes stay half-closed. + same ending line
+> Close-up of Chintu. He calmly sips chai, nods seriously as if saying something very wise, and says slowly in a sleepy Hindi voice: "क्योंकि दस दिन लगातार सोना... तो बहुत ज़्यादा हो जाता।" His eyes stay half-closed. 3D Pixar-style cartoon, cosy podcast studio with fairy lights, two microphones on a wooden table. Only the character who is speaking moves his lips. No other dialogue, no subtitles, no music.
 
 **scene4.mp4**
-> Wide shot. Bantu slowly facepalms and sighs in Hindi: "हे भगवान..." Chintu falls asleep with his head on the table next to the microphone, gentle snoring, small "Zzz" letters float up. Both stay in frame. Funny ending. + same ending line
+> Wide shot. Bantu slowly facepalms and sighs in Hindi: "हे भगवान..." Chintu falls asleep with his head on the table next to the microphone, gentle snoring, small "Zzz" letters float up. Both stay in frame. Funny ending. 3D Pixar-style cartoon, cosy podcast studio with fairy lights, two microphones on a wooden table. Only the character who is speaking moves his lips. No other dialogue, no subtitles, no music.
 
 ## Step 3 – Thumbnail
 
@@ -41,3 +41,8 @@ Every clip prompt ends with the same line, so all four look alike:
 ## Tips
 - If the lips don't match or a face doubles, generate that clip again. Don't fix it later.
 - If Hindi speech comes out wrong, delete the dialogue from the prompt and write "silent, no speech". The chat will then add the voice and lip-sync.
+
+## Length
+- Flow (Veo) makes one clip of up to 8 seconds per generation. Fit about 15–20 Hindi words of speech in one clip.
+- 4 clips = about 32 seconds. For a longer video, add more scenes, or use Extend in Flow's Scenebuilder.
+- Pictures (Step 1 and the thumbnail) are single images.
